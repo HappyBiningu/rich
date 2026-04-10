@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richfield Connect — About</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="about.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <div class="brand-logo">RC</div>
+      <span class="brand-name">Richfield <span>Connect</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="feed.html">Feed</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="signup.html" class="nav-cta btn">Sign Up</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="page-hero">
+    <div class="container">
+      <h1>About <em>Richfield Connect</em></h1>
+      <p>Learn about the platform built to transform student engagement at Richfield Graduate School of Technology.</p>
+    </div>
+  </div>
+
+  <!-- Mission -->
+  <section class="section">
+    <div class="container about-mission">
+      <div class="mission-text fade-in-up">
+        <h2 class="section-title">Our Mission</h2>
+        <div class="divider"></div>
+        <p>Richfield Connect was conceived to bridge the gap between academic life and digital community. We believe that meaningful connections between students don't stop at the classroom door.</p>
+        <p style="margin-top:1rem;">Our platform provides a structured, professional environment where students across all Richfield campuses can share ideas, celebrate achievements, and build lasting academic networks — free from the distractions and data concerns of commercial social media.</p>
+        <div class="mission-values">
+          <div class="value-item">
+            <span class="value-icon">🎯</span>
+            <div>
+              <strong>Academic Focus</strong>
+              <p>Designed specifically for the Richfield student community.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">🔐</span>
+            <div>
+              <strong>Data Privacy</strong>
+              <p>Your information stays within the institution — always.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">🤝</span>
+            <div>
+              <strong>Inclusivity</strong>
+              <p>All campuses, all programmes, one connected community.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mission-img fade-in-up delay-2">
+        <div class="about-illustration">
+          <div class="ai-ring ai-ring-1"></div>
+          <div class="ai-ring ai-ring-2"></div>
+          <div class="ai-center">RC</div>
+          <div class="ai-dot dot-1">📚</div>
+          <div class="ai-dot dot-2">💡</div>
+          <div class="ai-dot dot-3">🎓</div>
+          <div class="ai-dot dot-4">🌍</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section class="section tech-section">
+    <div class="container">
+      <h2 class="section-title text-center">Built With Modern Web Technology</h2>
+      <div class="divider" style="margin: 0.75rem auto 2.5rem;"></div>
+      <div class="tech-grid">
+        <div class="tech-card fade-in-up delay-1">
+          <div class="tech-badge">HTML5</div>
+          <p>Semantic, accessible markup for structure and meaning.</p>
+        </div>
+        <div class="tech-card fade-in-up delay-2">
+          <div class="tech-badge css">CSS3</div>
+          <p>Custom responsive design with flexbox, grid, and animations.</p>
+        </div>
+        <div class="tech-card fade-in-up delay-3">
+          <div class="tech-badge js">JavaScript</div>
+          <p>Advanced DOM manipulation, form validation, and local storage.</p>
+        </div>
+        <div class="tech-card fade-in-up delay-4">
+          <div class="tech-badge jq">jQuery</div>
+          <p>Dynamic UI effects, event handling, and live profile preview.</p>
+        </div>
+        <div class="tech-card fade-in-up delay-1">
+          <div class="tech-badge ls">LocalStorage</div>
+          <p>Client-side persistence for profiles, posts, and user sessions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team / Institution -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title text-center">About Richfield</h2>
+      <div class="divider" style="margin: 0.75rem auto 2.5rem;"></div>
+      <div class="about-richfield">
+        <p>Richfield Graduate School of Technology is one of South Africa's leading private higher education institutions, with campuses across the country offering a wide range of technology, business, and creative programmes.</p>
+        <p>This platform was developed as part of the Web Technology 511 curriculum — a practical demonstration of full-stack front-end development principles including responsive design, JavaScript interactivity, and data persistence.</p>
+        <div class="richfield-stats">
+          <div class="rs-item"><strong>12+</strong><span>Campuses nationwide</span></div>
+          <div class="rs-item"><strong>30+</strong><span>Years of excellence</span></div>
+          <div class="rs-item"><strong>40+</strong><span>Accredited programmes</span></div>
+          <div class="rs-item"><strong>50,000+</strong><span>Alumni globally</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="about-cta">
+    <div class="container" style="text-align:center;">
+      <h2>Join the Richfield Connect Community</h2>
+      <p>Create your academic profile today and start connecting with students across all Richfield campuses.</p>
+      <a href="signup.html" class="btn btn-gold" style="margin-top:1.5rem;">Sign Up Now →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 <strong>Richfield Connect</strong> · Richfield Graduate School of Technology · All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('#hamburger').on('click', function () {
+        $('#navLinks').toggleClass('open');
+      });
+      function revealOnScroll() {
+        $('.fade-in-up').each(function () {
+          if ($(this).offset().top < $(window).scrollTop() + $(window).height() - 60) {
+            $(this).css({ opacity: 1, transform: 'translateY(0)', transition: 'opacity 0.6s ease, transform 0.6s ease' });
+          }
+        });
+      }
+      $(window).on('scroll', revealOnScroll);
+      revealOnScroll();
+    });
+  </script>
+</body>
+</html>

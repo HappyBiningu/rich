@@ -1,0 +1,134 @@
+/* ── About Page ── */
+.text-center { text-align: center; }
+
+.about-mission {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+.mission-text p { color: var(--neutral-700); line-height: 1.75; }
+.mission-values { margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+.value-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--neutral-50);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--blue-500);
+}
+.value-icon { font-size: 1.5rem; flex-shrink: 0; }
+.value-item strong { display: block; color: var(--blue-900); font-weight: 600; margin-bottom: 0.2rem; }
+.value-item p { color: var(--neutral-600); font-size: 0.9rem; margin: 0; }
+
+/* Illustration */
+.about-illustration {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+}
+.ai-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid rgba(29,78,216,0.2);
+  animation: spin 20s linear infinite;
+}
+.ai-ring-1 { inset: 0; }
+.ai-ring-2 { inset: 30px; animation-direction: reverse; animation-duration: 15s; }
+.ai-center {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px; height: 80px;
+  background: linear-gradient(135deg, var(--blue-500), var(--blue-800));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 1.4rem; font-weight: 700;
+  color: var(--white);
+  box-shadow: 0 0 30px rgba(29,78,216,0.4);
+}
+.ai-dot {
+  position: absolute;
+  width: 48px; height: 48px;
+  background: var(--white);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+  box-shadow: var(--shadow-md);
+  border: 2px solid var(--blue-100);
+}
+.dot-1 { top: 0; left: 50%; transform: translateX(-50%); }
+.dot-2 { right: 0; top: 50%; transform: translateY(-50%); }
+.dot-3 { bottom: 0; left: 50%; transform: translateX(-50%); }
+.dot-4 { left: 0; top: 50%; transform: translateY(-50%); }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Tech grid */
+.tech-section { background: var(--blue-50); }
+.tech-grid {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.tech-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  text-align: center;
+  width: 180px;
+  flex-shrink: 0;
+  border: 1px solid var(--neutral-200);
+  transition: var(--transition);
+}
+.tech-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+.tech-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: var(--blue-900);
+  color: var(--white);
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 1rem;
+}
+.tech-badge.css  { background: #1572b6; }
+.tech-badge.js   { background: #f7df1e; color: #333; }
+.tech-badge.jq   { background: #0769ad; }
+.tech-badge.ls   { background: var(--neutral-800); }
+.tech-card p { color: var(--neutral-600); font-size: 0.85rem; line-height: 1.6; }
+
+/* About Richfield */
+.about-richfield { max-width: 800px; margin: 0 auto; text-align: center; }
+.about-richfield p { color: var(--neutral-700); line-height: 1.75; margin-bottom: 1rem; }
+.richfield-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.rs-item { text-align: center; }
+.rs-item strong { display: block; font-family: var(--font-display); font-size: 2rem; color: var(--blue-600); }
+.rs-item span { color: var(--neutral-600); font-size: 0.85rem; }
+
+/* About CTA */
+.about-cta {
+  background: linear-gradient(135deg, var(--blue-800), var(--blue-900));
+  color: var(--white);
+  padding: 4rem 2rem;
+}
+.about-cta h2 { font-family: var(--font-display); font-size: 2rem; margin-bottom: 0.75rem; }
+.about-cta p { color: var(--blue-100); font-size: 1rem; }
+
+@media (max-width: 900px) {
+  .about-mission { grid-template-columns: 1fr; gap: 2rem; }
+  .about-illustration { display: none; }
+  .richfield-stats { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 500px) {
+  .richfield-stats { grid-template-columns: 1fr 1fr; }
+  .tech-card { width: 140px; }
+}

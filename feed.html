@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richfield Connect — Feed</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="feed.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <div class="brand-logo">RC</div>
+      <span class="brand-name">Richfield <span>Connect</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="feed.html" class="active">Feed</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="signup.html" class="nav-cta btn">Sign Up</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page-hero" style="padding:3rem 2rem 2.5rem;">
+    <div class="container">
+      <h1>Student <em>Feed</em></h1>
+      <p>Share your thoughts, milestones, and ideas with the Richfield community.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container feed-layout">
+
+      <!-- ── Create Post Panel ── -->
+      <div class="feed-main">
+
+        <!-- Guest warning (shown when not logged in) -->
+        <div id="guestWarning" class="guest-warning" style="display:none;">
+          <span>🔒</span>
+          <p>You need a profile to post. <a href="signup.html">Sign up here</a> or <a href="profile.html">view your profile</a>.</p>
+        </div>
+
+        <!-- Post Composer (shown when logged in) -->
+        <div id="postComposer" class="post-composer" style="display:none;">
+          <div class="composer-header">
+            <div class="composer-avatar" id="composerAvatar">?</div>
+            <div>
+              <strong id="composerName">Loading...</strong>
+              <span class="composer-campus" id="composerCampus"></span>
+            </div>
+          </div>
+          <textarea id="postContent" class="post-textarea" placeholder="What's on your mind?" maxlength="500"></textarea>
+          <div class="composer-footer">
+            <span class="char-count" id="charCount">500 characters remaining</span>
+            <button class="btn btn-primary" id="postBtn">Post</button>
+          </div>
+        </div>
+
+        <!-- Feed List -->
+        <div id="feedList">
+          <div class="feed-loading">Loading posts...</div>
+        </div>
+
+      </div>
+
+      <!-- ── Sidebar ── -->
+      <aside class="feed-sidebar">
+        <div class="sidebar-card">
+          <h4>🌍 Community</h4>
+          <div class="sidebar-stat"><span>Posts today</span><strong id="sidebarPostCount">0</strong></div>
+          <div class="sidebar-stat"><span>Active students</span><strong>5,000+</strong></div>
+          <div class="sidebar-stat"><span>Campuses</span><strong>12</strong></div>
+        </div>
+        <div class="sidebar-card" style="margin-top:1rem;">
+          <h4>📌 Guidelines</h4>
+          <ul class="guidelines-list">
+            <li>Be respectful and professional</li>
+            <li>Share academic insights and ideas</li>
+            <li>Support your fellow students</li>
+            <li>No personal attacks or spam</li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 <strong>Richfield Connect</strong> · Richfield Graduate School of Technology · All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="feed.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('#hamburger').on('click', function () { $('#navLinks').toggleClass('open'); });
+    });
+  </script>
+</body>
+</html>

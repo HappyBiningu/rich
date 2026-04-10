@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richfield Connect — Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="home.css" />
+  <!-- jQuery via CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <div class="brand-logo">RC</div>
+      <span class="brand-name">Richfield <span>Connect</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="feed.html">Feed</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="signup.html" class="nav-cta btn">Sign Up</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text fade-in-up">
+        <div class="hero-eyebrow">Richfield Graduate School of Technology</div>
+        <h1>Connect. Learn.<br /><em>Grow Together.</em></h1>
+        <p>Richfield Connect is the secure, institution-focused academic social platform built exclusively for Richfield students. Share ideas, build networks, and engage with your academic community.</p>
+        <div class="hero-actions">
+          <a href="signup.html" class="btn btn-gold">Get Started Free</a>
+          <a href="about.html" class="btn btn-secondary" style="color:#fff;border-color:rgba(255,255,255,0.4);">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in-up delay-2">
+        <div class="hero-card">
+          <div class="hcard-header">
+            <div class="hcard-avatar">AT</div>
+            <div>
+              <div class="hcard-name">Amahle Themba</div>
+              <div class="hcard-role">BSc IT · Johannesburg Campus</div>
+            </div>
+          </div>
+          <p class="hcard-post">"Just submitted my Web Technology assignment — feeling proud of what we've built this semester! 🎓"</p>
+          <div class="hcard-footer">
+            <span>❤️ 24 likes</span>
+            <span>2 minutes ago</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Stats ── -->
+  <section class="stats-band">
+    <div class="container stats-grid">
+      <div class="stat-item fade-in-up delay-1">
+        <div class="stat-number">5,000+</div>
+        <div class="stat-label">Students Connected</div>
+      </div>
+      <div class="stat-item fade-in-up delay-2">
+        <div class="stat-number">12</div>
+        <div class="stat-label">Campuses</div>
+      </div>
+      <div class="stat-item fade-in-up delay-3">
+        <div class="stat-number">40+</div>
+        <div class="stat-label">Programmes</div>
+      </div>
+      <div class="stat-item fade-in-up delay-4">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Student Focused</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Features ── -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title text-center">Everything You Need to Thrive</h2>
+      <div class="divider" style="margin: 0.75rem auto 2.5rem;"></div>
+      <div class="features-grid">
+        <div class="feature-card fade-in-up delay-1">
+          <div class="feature-icon">🎓</div>
+          <h3>Academic Profiles</h3>
+          <p>Build your personalised academic identity — showcase your programme, interests, bio, and campus affiliation.</p>
+        </div>
+        <div class="feature-card fade-in-up delay-2">
+          <div class="feature-icon">📢</div>
+          <h3>Live Feed</h3>
+          <p>Share thoughts, milestones, and ideas with the Richfield community. Like and interact with peers in real time.</p>
+        </div>
+        <div class="feature-card fade-in-up delay-3">
+          <div class="feature-icon">🔒</div>
+          <h3>Secure & Private</h3>
+          <p>Your data stays within the institution. No ads, no third-party tracking — just a clean academic environment.</p>
+        </div>
+        <div class="feature-card fade-in-up delay-4">
+          <div class="feature-icon">📱</div>
+          <h3>Fully Responsive</h3>
+          <p>Access Richfield Connect from any device — desktop, tablet, or mobile — with the same great experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA Banner ── -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>Ready to join the community?</h2>
+        <p>Sign up in under 2 minutes and start connecting with Richfield students today.</p>
+      </div>
+      <a href="signup.html" class="btn btn-gold">Create Your Profile →</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <p>&copy; 2025 <strong>Richfield Connect</strong> · Richfield Graduate School of Technology · All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    /* Navigation hover animation (jQuery) */
+    $(document).ready(function () {
+      // Hamburger toggle
+      $('#hamburger').on('click', function () {
+        $('#navLinks').toggleClass('open');
+      });
+
+      // Smooth scroll-reveal
+      function revealOnScroll() {
+        $('.fade-in-up').each(function () {
+          var top = $(this).offset().top;
+          var windowBottom = $(window).scrollTop() + $(window).height();
+          if (top < windowBottom - 60) {
+            $(this).css({ opacity: 1, transform: 'translateY(0)', transition: 'opacity 0.6s ease, transform 0.6s ease' });
+          }
+        });
+      }
+      $(window).on('scroll', revealOnScroll);
+      revealOnScroll();
+
+      // Nav hover animation
+      $('.nav-links a').not('.nav-cta').on('mouseenter', function () {
+        $(this).stop(true).animate({}, 200);
+      });
+    });
+  </script>
+</body>
+</html>

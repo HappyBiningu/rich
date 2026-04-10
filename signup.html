@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richfield Connect — Sign Up</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="signup.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <div class="brand-logo">RC</div>
+      <span class="brand-name">Richfield <span>Connect</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="feed.html">Feed</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="signup.html" class="nav-cta btn active">Sign Up</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page-hero" style="padding: 3rem 2rem 2.5rem;">
+    <div class="container">
+      <h1>Create Your <em>Profile</em></h1>
+      <p>Join the Richfield Connect community — it takes less than 2 minutes.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container signup-layout">
+
+      <!-- ── Registration Form ── -->
+      <div class="form-wrapper fade-in-up">
+        <h2 class="form-title">Student Registration</h2>
+        <p class="form-subtitle">All fields are required.</p>
+
+        <form id="signupForm" novalidate>
+
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="fullName">Full Name <span>*</span></label>
+            <input type="text" id="fullName" class="form-control" placeholder="e.g. Amahle Themba" autocomplete="name" />
+            <div class="error-msg" id="err-fullName">Please enter your full name.</div>
+          </div>
+
+          <!-- Student Number -->
+          <div class="form-group">
+            <label for="studentNum">Student Number <span>*</span></label>
+            <input type="text" id="studentNum" class="form-control" placeholder="e.g. 2301234" inputmode="numeric" />
+            <div class="error-msg" id="err-studentNum">Student number must contain only digits.</div>
+          </div>
+
+          <!-- Campus -->
+          <div class="form-group">
+            <label for="campus">Campus / DL <span>*</span></label>
+            <select id="campus" class="form-control">
+              <option value="">— Select your campus —</option>
+              <option>Johannesburg</option>
+              <option>Durban</option>
+              <option>Cape Town</option>
+              <option>Pretoria</option>
+              <option>Port Elizabeth</option>
+              <option>East London</option>
+              <option>Bloemfontein</option>
+              <option>Distance Learning (DL)</option>
+            </select>
+            <div class="error-msg" id="err-campus">Please select your campus.</div>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email">Email Address <span>*</span></label>
+            <input type="email" id="email" class="form-control" placeholder="you@richfield.ac.za" autocomplete="email" />
+            <div class="error-msg" id="err-email">Please enter a valid email address.</div>
+          </div>
+
+          <!-- Interests -->
+          <div class="form-group">
+            <label for="interests">Interests <span>*</span></label>
+            <input type="text" id="interests" class="form-control" placeholder="e.g. Web Dev, AI, Cybersecurity" />
+            <div class="error-msg" id="err-interests">Please enter at least one interest.</div>
+            <small style="color:var(--neutral-500);font-size:0.8rem;margin-top:0.3rem;display:block;">Separate multiple interests with commas.</small>
+          </div>
+
+          <!-- Short Bio -->
+          <div class="form-group">
+            <label for="bio">Short Bio <span>*</span></label>
+            <textarea id="bio" class="form-control" rows="3" placeholder="Tell the community a little about yourself..."></textarea>
+            <div class="error-msg" id="err-bio">Please enter a short bio (at least 10 characters).</div>
+          </div>
+
+          <!-- Password -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="password">Password <span>*</span></label>
+              <input type="password" id="password" class="form-control" placeholder="Min. 8 characters" autocomplete="new-password" />
+              <div class="error-msg" id="err-password">Password must be at least 8 characters.</div>
+            </div>
+            <div class="form-group">
+              <label for="confirmPassword">Confirm Password <span>*</span></label>
+              <input type="password" id="confirmPassword" class="form-control" placeholder="Repeat password" autocomplete="new-password" />
+              <div class="error-msg" id="err-confirmPassword">Passwords do not match.</div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+            Create My Profile →
+          </button>
+          <p class="login-link">Already have an account? <a href="profile.html">View your profile</a></p>
+        </form>
+      </div>
+
+      <!-- ── Live Profile Preview ── -->
+      <div class="preview-wrapper fade-in-up delay-2">
+        <div class="preview-label">
+          <span class="live-dot"></span> Live Profile Preview
+        </div>
+        <div class="preview-card" id="previewCard">
+          <div class="preview-avatar" id="previewAvatar">?</div>
+          <div class="preview-name" id="previewName">Your Name</div>
+          <div class="preview-campus" id="previewCampus">Campus · Student</div>
+          <div class="preview-bio" id="previewBio">Your bio will appear here as you type...</div>
+          <div class="preview-interests" id="previewInterests">
+            <span class="tag" style="opacity:0.5;">Your interests</span>
+          </div>
+        </div>
+        <div class="preview-note">
+          <strong>💡 Tip:</strong> Start filling in the form — your profile preview updates in real time!
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 <strong>Richfield Connect</strong> · Richfield Graduate School of Technology · All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="signup.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('#hamburger').on('click', function () {
+        $('#navLinks').toggleClass('open');
+      });
+    });
+  </script>
+</body>
+</html>

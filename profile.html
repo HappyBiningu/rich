@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richfield Connect — Profile</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <div class="brand-logo">RC</div>
+      <span class="brand-name">Richfield <span>Connect</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="feed.html">Feed</a></li>
+      <li><a href="profile.html" class="active">Profile</a></li>
+      <li><a href="signup.html" class="nav-cta btn">Sign Up</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- No-profile message (shown when not logged in) -->
+  <div id="noProfile" class="no-profile-msg" style="display:none;">
+    <div class="np-card">
+      <div class="np-icon">👤</div>
+      <h2>No Profile Found</h2>
+      <p>You haven't created a Richfield Connect profile yet. Sign up to get started!</p>
+      <a href="signup.html" class="btn btn-primary" style="margin-top:1rem;">Create My Profile</a>
+    </div>
+  </div>
+
+  <!-- Profile Page Content (shown when logged in) -->
+  <div id="profilePage" style="display:none;">
+
+    <!-- Profile Hero -->
+    <div class="profile-hero">
+      <div class="profile-hero-bg"></div>
+      <div class="container profile-hero-content">
+        <div class="profile-avatar" id="profileAvatar">?</div>
+        <div class="profile-info">
+          <h1 id="profileName">Loading...</h1>
+          <p id="profileCampusEmail" class="profile-meta"></p>
+          <div class="profile-tags" id="profileInterestTags"></div>
+        </div>
+        <div class="profile-actions">
+          <a href="feed.html" class="btn btn-gold">Go to Feed →</a>
+          <button class="btn btn-secondary" id="logoutBtn" style="color:#fff;border-color:rgba(255,255,255,0.4);">Log Out</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container profile-layout">
+
+        <!-- Left: Details -->
+        <div class="profile-details">
+
+          <!-- About section (with slide toggle) -->
+          <div class="profile-section-card">
+            <div class="section-header toggle-header" data-target="aboutBody">
+              <h3>About Me</h3>
+              <span class="toggle-icon">▲</span>
+            </div>
+            <div class="section-body" id="aboutBody">
+              <p id="profileBio" class="profile-bio-text">Loading...</p>
+            </div>
+          </div>
+
+          <!-- Academic Details (with slide toggle) -->
+          <div class="profile-section-card">
+            <div class="section-header toggle-header" data-target="academicBody">
+              <h3>Academic Details</h3>
+              <span class="toggle-icon">▲</span>
+            </div>
+            <div class="section-body" id="academicBody">
+              <div class="detail-row">
+                <span class="detail-label">Student Number</span>
+                <span id="profileStudentNum" class="detail-value">—</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Campus</span>
+                <span id="profileCampus" class="detail-value">—</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Email</span>
+                <span id="profileEmail" class="detail-value">—</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Member Since</span>
+                <span id="profileDate" class="detail-value">—</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact / activity -->
+          <div class="profile-section-card">
+            <div class="section-header toggle-header" data-target="activityBody">
+              <h3>Activity</h3>
+              <span class="toggle-icon">▲</span>
+            </div>
+            <div class="section-body" id="activityBody">
+              <div class="detail-row">
+                <span class="detail-label">Posts</span>
+                <span id="profilePostCount" class="detail-value">0</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Status</span>
+                <span class="detail-value" style="color:var(--success);font-weight:600;">● Active</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Recent Posts -->
+        <div class="profile-posts-panel">
+          <h3 class="posts-panel-title">Recent Posts</h3>
+          <div id="profilePostsList">
+            <div class="empty-posts">
+              <span>📝</span>
+              <p>No posts yet. <a href="feed.html">Head to the Feed</a> to share your first post!</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div><!-- /profilePage -->
+
+  <footer class="footer">
+    <p>&copy; 2025 <strong>Richfield Connect</strong> · Richfield Graduate School of Technology · All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="profile.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('#hamburger').on('click', function () { $('#navLinks').toggleClass('open'); });
+    });
+  </script>
+</body>
+</html>
